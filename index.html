@@ -1,4 +1,12 @@
-<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>土木研选 · 院校库</title>
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="tumu-build" content="219afe3c056d4119">
+<meta name="theme-color" content="#10374a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="土木研选">
+<link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest"><title>土木研选 · 院校库</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#162e41;font:16px/1.55 "Microsoft YaHei",sans-serif}header,section,aside{background:white}main,nav{width:min(1180px,94%);margin:auto}nav,.row,.line{display:flex;align-items:center;gap:12px}nav{height:72px;gap:26px}nav b{font-size:21px;letter-spacing:1px;margin-right:20px}nav i{font-style:normal;background:#08796e;color:white;border-radius:10px;padding:6px 9px}nav a{margin-left:auto}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #dce4ea;background:white;border-radius:9px;padding:10px 12px;min-width:0}button,select{cursor:pointer}button:hover,a:hover{color:#06a28f}a,.active{color:#027567;text-decoration:none}nav button{border:0;padding:0}.active{font-weight:bold;border-bottom:3px solid;border-radius:0;line-height:69px}
 .hero{position:relative;overflow:hidden;background:linear-gradient(110deg,#102f47,#115367 65%,#208987);border-radius:18px;color:white;margin:26px 0 20px;padding:32px 36px}.hero svg{position:absolute;right:0;bottom:0;height:100%;width:60%}.hero div{position:relative}h1{margin:0 0 9px;font-size:32px;letter-spacing:2px}.hero span{color:#c6eae7}.grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;align-items:start}section,aside{border-radius:16px;border:1px solid #e0e7ec;padding:22px}h2{font-size:20px;margin:0}small,p,footer{font-size:14px;color:#617586}.row{justify-content:space-between}.filters{margin:19px 0;display:flex;gap:8px;font-size:14px}.filters input{flex:1}select{appearance:none;padding-right:30px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23456374' fill='none'/%3E%3C/svg%3E") no-repeat right 10px center}
@@ -13,10 +21,34 @@ main,nav{width:min(1280px,94%)}.hero{margin:20px 0;padding:26px 32px}.hero span{
 dialog{border:0;border-radius:16px;color:inherit;width:min(96vw,1050px);padding:22px;max-height:90dvh}dialog::backdrop{background:#102d4077}dialog aside{border:0;padding:0}dialog td{white-space:normal;min-width:165px;vertical-align:top}dialog td:first-child{min-width:108px;color:#506679;background:#f3f7f9}dialog .row{position:sticky;top:-22px;background:white;z-index:3;padding:8px 0}#ai{width:min(94vw,620px)}#tray{position:sticky;bottom:10px;background:#123b4c;color:white;border-radius:12px;padding:12px 18px;z-index:3;box-shadow:0 5px 16px #0e35432b;margin-top:15px;font-size:14px}#tray button{background:#eefaf9;color:#16534e}#tray[hidden]{display:none}.chip{font-size:13px;padding:3px 7px;background:#e6f6f2;color:#14736b;border-radius:5px}
 details section{margin-top:12px}footer{padding-bottom:50px}
 @media(max-width:740px){.hero{padding:18px}nav button{white-space:nowrap}nav{gap:12px}.hero span{font-size:13px}.filters select{flex:auto}td,th{padding:11px 7px}td b{font-size:14px}#tray{padding:10px}.actions{margin:0}section{padding:12px}dialog{padding:12px}dialog .row{top:-12px}nav b{font-size:16px}nav i{display:none}.tools h2{font-size:18px}}
-.dirlink{border:0;background:transparent;padding:4px 0;color:#006d64;font-size:13px}.scope{white-space:normal;min-width:100px;max-width:175px;font-size:12px;line-height:1.5}.dirtext{white-space:pre-line;min-width:235px;line-height:1.7}.direction{padding:14px 0;border-top:1px solid #dce6e6;line-height:1.6}.direction p{margin:4px 0;overflow-wrap:anywhere}summary{cursor:pointer;color:#006d64}.direction{overflow-wrap:anywhere}dialog .dirtext{max-width:500px}.scope{color:#426661}dialog .scope{max-width:none}@media(max-width:620px){.scroll tr td:first-child{max-width:136px;white-space:normal;overflow-wrap:anywhere}.scroll tr td:first-child small{margin-left:0!important}.scroll td:nth-child(2){white-space:normal;min-width:95px}.scroll th:first-child{min-width:104px}} </style><header><nav><b><i>研</i> 土木研选</b><button id="all" class="active">院校库</button><button id="fav">我的收藏</button><a href="https://yz.chsi.com.cn/" target="_blank" rel="noopener">研招网</a></nav></header>
+.dirlink{border:0;background:transparent;padding:4px 0;color:#006d64;font-size:13px}.scope{white-space:normal;min-width:100px;max-width:175px;font-size:12px;line-height:1.5}.dirtext{white-space:pre-line;min-width:235px;line-height:1.7}.direction{padding:14px 0;border-top:1px solid #dce6e6;line-height:1.6}.direction p{margin:4px 0;overflow-wrap:anywhere}summary{cursor:pointer;color:#006d64}.direction{overflow-wrap:anywhere}dialog .dirtext{max-width:500px}.scope{color:#426661}dialog .scope{max-width:none}@media(max-width:620px){.scroll tr td:first-child{max-width:136px;white-space:normal;overflow-wrap:anywhere}.scroll tr td:first-child small{margin-left:0!important}.scroll td:nth-child(2){white-space:normal;min-width:95px}.scroll th:first-child{min-width:104px}} 
+body{padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);-webkit-text-size-adjust:100%}
+header{padding-top:env(safe-area-inset-top);background:linear-gradient(#10374a 0 env(safe-area-inset-top),white env(safe-area-inset-top))}
+#tray{bottom:calc(10px + env(safe-area-inset-bottom))}
+dialog{max-height:calc(96dvh - 2 * max(env(safe-area-inset-top),env(safe-area-inset-bottom)));max-width:calc(96vw - 2 * max(env(safe-area-inset-left),env(safe-area-inset-right)))}
+.sync{display:flex;align-items:center;justify-content:space-between;margin:-6px 3px 12px;color:#32635e;gap:8px;font-size:13px}
+.sync button{font-size:13px;background:none;color:#006d64;border:0;padding:8px 0;white-space:nowrap}
+nav b{display:flex;align-items:center;gap:8px;white-space:nowrap}nav img{border-radius:9px}
+@media(max-width:740px){.filters input,.filters select{font-size:16px;min-height:44px;min-width:0}.filters select{flex:1 1 42%;width:42%}.filters input{width:100%;flex:1 1 100%}nav{gap:6px;justify-content:space-between;height:62px}nav button{padding:8px 6px;font-size:14px;min-height:44px}nav a{display:none}.tools button,.dirlink{min-height:40px}.hero{margin:12px 0}.sync{margin:0 3px 9px}.hero span{display:block}nav img{width:30px;height:30px}dialog{overscroll-behavior:contain}#tray{max-height:40dvh;overflow:auto}}
+@media(max-width:365px){nav img{display:none}}
+@media(max-width:740px){
+nav button.active{line-height:normal;height:100%}.hero svg{opacity:.22}
+.filters{display:grid;grid-template-columns:1fr 1fr auto;margin:12px 0}
+.filters select,.filters input{width:100%;padding:7px 8px}.filters input{grid-column:1/3}.filters select:nth-child(odd){grid-column:2/4}
+#reset{grid-row:1;grid-column:3;padding:6px}
+.tools{gap:6px}.tools button{padding:6px 9px;font-size:13px}
+.tools:has(#mode) .actions{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;width:100%}
+.tools:has(#mode) .actions button{padding:4px 0}
+.tools:has(#mode) small{font-size:12px}
+.help{margin:8px 0 12px;font-size:13px}.help summary{padding:5px 0}
+.scroll:has(#rows) td:first-child{max-width:125px}
+#rows td:nth-child(2){max-width:122px;min-width:106px;white-space:normal}
+}
+@media(min-width:741px){.help summary{display:none}}
+</style><header><nav><b><img width="36" height="36" alt="" src="./icon-180.png"> 土木研选</b><button id="all" class="active">院校库</button><button id="fav">我的收藏</button><a href="https://yz.chsi.com.cn/" target="_blank" rel="noopener">研招网</a></nav></header>
 <main><div class="hero"><svg viewBox="0 0 690 165" preserveAspectRatio="xMaxYMax slice" id="bridge"></svg><div><h1>土木考研择校</h1><span id="summary"></span></div></div>
 
-<section>
+<div class="sync"><span id="syncState" role="status">正在检查离线数据…</span><button id="syncBtn" type="button">检查更新</button></div><section>
 <div class="tools"><h2 id="titleText">院校与专业</h2><small id="count"></small><div class="actions"><button id="coverage">核查进度</button><button id="export">导出筛选结果</button></div></div>
 <div class="filters"><input aria-label="搜索院校和专业" id="query" placeholder="院校、方向、代码或专业课" type="search">
 <select aria-label="院校层次" id="tier"><option value="">全部层次</option><option>985</option><option value="211">211（非 985）</option><option>福建理工</option></select>
@@ -25,8 +57,8 @@ details section{margin-top:12px}footer{padding-bottom:50px}
 <select aria-label="专业课" id="course"><option value="">全部专业课</option><option>材料力学</option><option>结构力学</option><option>土力学</option><option>工程力学</option></select><select aria-label="来源" id="source"><option value="">目录筛选</option><option value="added">本次新增专业</option><option value="full">含全日制统考</option><option value="part">含非全日制统考</option><option value="partial">方向未列全</option><option value="patch">仅看导入补丁</option></select>
 <select aria-label="排序" id="sort"><option value="">综合排序</option><option value="open27">27 统考计划从多到少</option><option value="over">26 超国家线从低到高</option><option value="cut26">26 复试线从低到高</option><option value="admitted26">26 拟录取从多到少</option><option value="mid26">26 中位分从低到高</option></select><button id="reset">重置</button></div>
 <div class="tools"><small>勾选 2–4 项对比。* 为机构全校汇总，† 为机构目录选例，点详情核对出处。</small><div class="actions"><button id="mode">考试科目</button><button id="history">历年复试线</button><button id="results">拟录取</button><button id="normal">招生概览</button></div></div>
-<div id="info" style="background:#eff8f6;color:#20584f;font-size:14px;padding:12px 16px;margin-bottom:12px;border-radius:8px"></div>
-<div class="scroll"><table><thead id="head"></thead><tbody id="rows"></tbody></table></div>
+<details class="help" open><summary>查看数据口径与使用说明</summary><div id="info" style="background:#eff8f6;color:#20584f;font-size:14px;padding:12px 16px;margin-bottom:12px;border-radius:8px"></div>
+</details><div class="scroll"><table><thead id="head"></thead><tbody id="rows"></tbody></table></div>
 <p>— 表示暂无可比数据。年份为入学年份。机构汇总可能跨学院、方向或校区，复试线、计划与拟录取人数不能互相替代。085900 可能包括水利等方向，请逐项核实。</p></section>
 <div class="tools" id="tray" hidden><span id="selection"></span><div class="actions"><button id="clear">清空</button><button id="compare">横向对比</button></div></div>
 <dialog id="detail"><div class="row"><h2 id="heading"></h2><button onclick="this.closest('dialog').close()">关闭</button></div><div id="content"></div></dialog>
@@ -101,4 +133,50 @@ const quote=s=>'"'+String(s).replaceAll('"','""')+'"'
 const csv=[Object.values(fields).concat('来源链接'),...ids.map(i=>{let r=data[i];return Object.keys(fields).map(k=>(k==='code'?'\t':'')+val(r,k)+(r[k]==null&&val(r,k)!=='—'?' *':'')).concat([...links(r),r.portal,...Object.values(r.proof||{}),...publicRefs].filter((u,i,a)=>i===a.indexOf(u)).join(' '))})].map(row=>row.map(quote).join(',')).join('\r\n')
 let a=document.createElement('a');a.download='土木研选.csv';a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 render()
+</script><script>;(async()=>{
+ const help=document.querySelector('.help')
+ if(help){const mobile=matchMedia('(max-width:740px)');help.open=!mobile.matches;mobile.addEventListener('change',()=>{help.open=!mobile.matches})}
+ const status=document.getElementById('syncState'),button=document.getElementById('syncBtn')
+ if(!('serviceWorker' in navigator)){status.textContent='当前环境不支持离线保存';button.hidden=true;return}
+ const sw=navigator.serviceWorker,version=document.querySelector('meta[name=tumu-build]').content
+ let reg,ready=false,pending=false,last=0
+ function display(){
+  status.textContent=pending?'新版院校库已下载':ready?(navigator.onLine?'已保存，可离线使用':'离线中 · 使用已保存的院校库'):navigator.onLine?'正在保存离线数据…':'离线中 · 尚未确认缓存'
+  button.textContent=pending?'加载新版':'检查更新'
+  button.disabled=!navigator.onLine&&!pending
+ }
+ const ask=()=>sw.controller?.postMessage('revision')
+ sw.addEventListener('message',e=>{
+  if(!e.data?.revision||e.source!==sw.controller)return
+  ready=e.data.saved
+  pending=ready&&e.data.revision!==version
+  display()
+  if(pending&&!document.hidden&&!document.querySelector('dialog[open]')&&!picked.length&&!only&&!filters.some(k=>$(k).value)&&scrollY<80)location.reload()
+ })
+ sw.addEventListener('controllerchange',ask)
+ async function check(force=false){
+  if(pending&&force){location.reload();return}
+  display()
+  if(!reg||pending||!navigator.onLine||(!force&&Date.now()-last<60000))return
+  last=Date.now()
+  if(force)status.textContent='正在检查更新…'
+  try{
+   await reg.update()
+   if(force&&!pending)status.textContent=reg.installing?'正在下载新版…':ready?'已是当前发布版本 · 可离线使用':'正在准备离线数据…'
+  }catch{status.textContent=ready?'暂时无法更新 · 可离线使用':'无法检查更新，请联网重试'}
+ }
+ button.onclick=()=>reg?check(true):location.reload()
+ addEventListener('online',()=>{last=0;check()})
+ addEventListener('offline',display)
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden){ask();check()}})
+ addEventListener('pageshow',()=>{ask();check()})
+ display()
+ try{
+  reg=await sw.register('./sw.js',{scope:'./',updateViaCache:'none'})
+  if(reg.installing)reg.installing.addEventListener('statechange',e=>{if(e.target.state==='redundant'&&!ready)status.textContent='离线保存失败，请联网重试'})
+  await sw.ready
+  ask()
+  if(reg.active&&!reg.installing)check()
+ }catch{status.textContent='未能启用离线保存，请联网重试'}
+})()
 </script></html>
