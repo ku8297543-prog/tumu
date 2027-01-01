@@ -76,15 +76,29 @@ def table(doc,name,y):
    code=code[0] if code else {'土木工程':'081400','土木水利':'085900'}.get(get('code')) if name=='福建理工大学' else None
    if code and re.fullmatch(r'[1-4]\d\d|500',get('score')):rows.append((code,int(get('score'))))
  return rows
+def strict_pdf(s,y,t):
+ # Accept only a published full-time roster with an unambiguous column sequence.
+ head=re.sub(r'\s','',s[:400])
+ if not re.search('专业代码专业名称学习方式初试(总)?(成绩|分数)',head):return [],y,batch(t)
+ if '公示' not in head and '名单' not in head:return [],y,batch(t)
+ result=[]
+ for line in s.splitlines():
+  if '非全日制' in line or re.search('退役|专项|骨干|少干|士兵|推免|单考|免试|候补|放弃|不录取|未录取|不拟录取',line):continue
+  if '全日制' not in line or not re.search(r'\b(?:0814[A-Z0-9]{2}|08590[0156])\b',line):continue
+  m=re.search(r'\b(0814[A-Z0-9]{2}|08590[0156])\s+[^\d\s]{2,32}\s+全日制\s+([1-4]\d{2})\b',line)
+  if not m:return [],y,batch(t)
+  result.append((m[1],int(m[2])))
+ return result,y,batch(t)
 def pdf(raw,name,fallback=None):
- if name not in ('福州大学','南昌大学','重庆大学','海南大学','吉林大学'):return [],None,''
+ if not raw.startswith(b'%PDF'):return [],None,''
  doc=pypdf.PdfReader(io.BytesIO(raw))
  if len(doc.pages)>350:raise ValueError()
  s='\n'.join(p.extract_text() for p in doc.pages)
  title=s[:220];y=year(title) or fallback
  if not y and name=='福州大学':y=year(s[:3500])
- if '推免' in title and '不含推免' not in title:return [],None,''
+ if ('推免' in title and '不含推免' not in title) or '推荐免试' in title or '博士' in title:return [],None,''
  if '拟录取' not in title or not y:return [],None,''
+ if name not in ('福州大学','南昌大学','重庆大学','海南大学','吉林大学'):return strict_pdf(s,y,title)
  rows=[]
  for line in s.splitlines():
   if (name not in ('重庆大学','海南大学','吉林大学') and not re.search(r'\d{15}',line)) or re.search('非全日制|士兵|少干|退役|骨干|专项|立功|推免|候补|不拟录取',line):continue
@@ -130,26 +144,30 @@ def scan(name):
  source=sources[name];root=source['root']
  rec=dict(previous.get(name,{}));rec['attempt']=stamp
  try:pages=discover(root);rec['checked']=stamp
- except Exception:pages={}
+ except Exception:
+  pages={}
+  if source.get('alternate'):
+   try:root=source['alternate'];pages=discover(root);rec['checked']=stamp
+   except Exception:pages={}
  old={p['url']:p for p in rec.get('documents',[])}
  for u in list(source['seeds'])+list(pages):
   try:
    time.sleep(1.3)
-   doc=download(u,root)
+   doc=download(u,source['root'] if u in source['seeds'] else root)
    if isinstance(doc,bytes):rows,y,b=pdf(doc,name,2026 if '484849302AD08BEA9BE67252BDE' in u else pages.get(u))
    else:
     title=doc.title.get_text(strip=True) if doc.title else ''
     if not notice(title) and u not in source['seeds']:
-     old.pop(u,None)
      continue
     y=year(title) or pages.get(u)
     rows=table(doc,name,y);b=batch(title)
-    if not rows and name in ('福州大学','南昌大学','重庆大学','海南大学','吉林大学'):
+    if not rows:
      for t,v in links(doc,u):
       if re.search(r'\.pdf|download\.jsp',v,re.I) and '拟录取' in t:
-       raw=download(v,root)
+       raw=download(v,u)
        if isinstance(raw,bytes):
-        rows,y,b=pdf(raw,name,y)
+        rows,newyear,b=pdf(raw,name,y)
+        y=newyear or y
         if rows:break
    if not y:continue
    stats=summary(rows)

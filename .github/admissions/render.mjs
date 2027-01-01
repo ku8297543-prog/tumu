@@ -15,7 +15,7 @@ for(const [n,r] of Object.entries(db)){
  for(const d of r.documents){
   assert(Object.keys(d).every(k=>['date','year','batch','stats','url'].includes(k)))
   const u=new URL(d.url)
-  assert(u.protocol==='https:'&&u.origin===new URL(sources[n].root).origin&&!u.username&&!u.password&&!/[\s<>"]|\d{15}/.test(d.url))
+  assert(u.protocol==='https:'&&[sources[n].root,sources[n].alternate].filter(Boolean).some(s=>new URL(s).origin===u.origin)&&!u.username&&!u.password&&!/[\s<>"]|\d{15}/.test(d.url))
   assert(date(d.date)&&[2025,2026,2027,2028].includes(d.year)&&['一志愿','调剂','未区分志愿'].includes(d.batch))
   docs++
   for(const [code,v] of Object.entries(d.stats)){
@@ -40,3 +40,4 @@ for(const script of next.matchAll(/<script>([\s\S]*?)<\/script>/g))new Function(
 fs.writeFileSync('index.html',next.replace(v,rev))
 fs.writeFileSync('sw.js',sw.replace(v,rev))
 console.log('公示',docs,'批次专业统计',records,'PWA',rev)
+

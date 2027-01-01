@@ -106,8 +106,9 @@
     "seeds": []
   },
   "大连理工大学": {
-    "root": "https://yjszs.dlut.edu.cn/",
-    "seeds": []
+    "root": "https://sche.dlut.edu.cn/",
+    "seeds": [],
+    "alternate": "https://yjszs.dlut.edu.cn/"
   },
   "华南理工大学": {
     "root": "https://yz.scut.edu.cn/",
@@ -118,8 +119,9 @@
     "seeds": []
   },
   "武汉大学": {
-    "root": "https://yz.whu.edu.cn/",
-    "seeds": []
+    "root": "https://civ.whu.edu.cn/",
+    "seeds": [],
+    "alternate": "https://yz.whu.edu.cn/"
   },
   "浙江大学": {
     "root": "https://www.ccea.zju.edu.cn/",
@@ -274,8 +276,9 @@
     "seeds": []
   },
   "石河子大学": {
-    "root": "https://yz.shzu.edu.cn/",
-    "seeds": []
+    "root": "https://sjxy.shzu.edu.cn/",
+    "seeds": [],
+    "alternate": "https://yz.shzu.edu.cn/"
   },
   "武汉理工大学": {
     "root": "https://gd.whut.edu.cn/",
@@ -294,7 +297,8 @@
     "seeds": []
   },
   "南京师范大学": {
-    "root": "https://yz.njnu.edu.cn/",
-    "seeds": []
+    "root": "https://grad.njnu.edu.cn/",
+    "seeds": [],
+    "alternate": "https://yz.njnu.edu.cn/"
   }
 }
