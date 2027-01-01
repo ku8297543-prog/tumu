@@ -1,0 +1,20 @@
+name: 研招网连通性检查
+on: workflow_dispatch
+permissions: {}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: 检查福建理工大学公开目录
+        run: |
+          node --input-type=module <<'JS'
+          const u='https://yz.chsi.com.cn/zsml/'
+          const res=await fetch(u,{signal:AbortSignal.timeout(30000)})
+          console.log(res.status,(await res.text()).match(/curYear:\s*"(\d+)"/)?.[1])
+          const r=await fetch(u+'rs/yjfxs.do',{method:'POST',body:new URLSearchParams({dwdm:'10388',zydm:'081400',zymc:'土木工程',start:'0'}),signal:AbortSignal.timeout(30000)})
+          console.log(r.status)
+          const a=await r.json()
+          if(!a.flag||!a.msg?.list?.some(x=>x.dwmc==='福建理工大学'))throw Error('目录不可用')
+          console.log('福建理工大学方向数',a.msg.totalCount)
+          JS
