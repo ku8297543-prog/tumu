@@ -1,4 +1,4 @@
-const revision='ab4f6e98e961945f', prefix='tumu-directory-', cacheName=prefix+revision
+const revision='e8ef588031645bbd', prefix='tumu-directory-', cacheName=prefix+revision
 const files=['index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png']
 const absolute=f=>new URL(f,self.registration.scope).href
 self.addEventListener('install',event=>event.waitUntil((async()=>{

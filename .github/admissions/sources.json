@@ -1,0 +1,300 @@
+{
+  "福建理工大学": {
+    "root": "https://civil.fjut.edu.cn/2431/list.htm",
+    "seeds": [
+      "https://civil.fjut.edu.cn/2026/0331/c2431a265743/page.htm",
+      "https://civil.fjut.edu.cn/2026/0411/c2431a266356/page.htm",
+      "https://civil.fjut.edu.cn/2026/0413/c2431a266472/page.htm"
+    ]
+  },
+  "福州大学": {
+    "root": "https://civil.fzu.edu.cn/zsjy/zsxx/yjszs.htm",
+    "seeds": [
+      "https://civil.fzu.edu.cn/__local/9/16/5C/484849302AD08BEA9BE67252BDE_CDFB10A0_19BEE.pdf",
+      "https://civil.fzu.edu.cn/__local/6/FF/E2/B9463789448D83D5E17F82BCC90_3AE8BD50_3920B.pdf",
+      "https://civil.fzu.edu.cn/__local/8/4D/F8/0EB9B8C79E7440A1C88F04FF484_9FC3027E_3AFD5.pdf"
+    ]
+  },
+  "厦门大学": {
+    "root": "https://archt.xmu.edu.cn/",
+    "seeds": []
+  },
+  "河北工业大学": {
+    "root": "https://tm.hebut.edu.cn/",
+    "seeds": []
+  },
+  "重庆大学": {
+    "root": "https://yz.cqu.edu.cn/",
+    "seeds": [
+      "https://yz.cqu.edu.cn/upload/202605/4b1f5c4d.pdf"
+    ]
+  },
+  "东南大学": {
+    "root": "https://civil.seu.edu.cn/",
+    "seeds": []
+  },
+  "湖南大学": {
+    "root": "https://ce.hnu.edu.cn/",
+    "seeds": [
+      "https://ce.hnu.edu.cn/info/1322/13608.htm"
+    ]
+  },
+  "西南交通大学": {
+    "root": "https://yz.swjtu.edu.cn/",
+    "seeds": []
+  },
+  "同济大学": {
+    "root": "https://civileng.tongji.edu.cn/",
+    "seeds": []
+  },
+  "吉林大学": {
+    "root": "https://yzb.jlu.edu.cn/",
+    "seeds": [
+      "https://yzb.jlu.edu.cn/__local/7/89/9A/55738180C25754FFBEA58A590AA_272C2D43_15FAC1.pdf?e=.pdf"
+    ]
+  },
+  "中国农业大学": {
+    "root": "https://water.cau.edu.cn/",
+    "seeds": []
+  },
+  "东北大学": {
+    "root": "https://yz.neu.edu.cn/",
+    "seeds": []
+  },
+  "哈尔滨工业大学": {
+    "root": "https://civil.hit.edu.cn/",
+    "seeds": []
+  },
+  "华中科技大学": {
+    "root": "https://civil.hust.edu.cn/",
+    "seeds": []
+  },
+  "兰州大学": {
+    "root": "https://yz.lzu.edu.cn/",
+    "seeds": []
+  },
+  "山东大学": {
+    "root": "https://www.yz.sdu.edu.cn/",
+    "seeds": []
+  },
+  "上海交通大学": {
+    "root": "https://oce.sjtu.edu.cn/",
+    "seeds": []
+  },
+  "天津大学": {
+    "root": "https://jgxy.tju.edu.cn/",
+    "seeds": []
+  },
+  "西北农林科技大学": {
+    "root": "https://sjxy.nwafu.edu.cn/",
+    "seeds": []
+  },
+  "中国海洋大学": {
+    "root": "https://coe.ouc.edu.cn/",
+    "seeds": []
+  },
+  "中南大学": {
+    "root": "https://civil.csu.edu.cn/",
+    "seeds": []
+  },
+  "西安交通大学": {
+    "root": "https://yz.xjtu.edu.cn/",
+    "seeds": []
+  },
+  "中山大学": {
+    "root": "https://civil.sysu.edu.cn/",
+    "seeds": []
+  },
+  "大连理工大学": {
+    "root": "https://yjszs.dlut.edu.cn/",
+    "seeds": []
+  },
+  "华南理工大学": {
+    "root": "https://yz.scut.edu.cn/",
+    "seeds": []
+  },
+  "四川大学": {
+    "root": "https://yz.scu.edu.cn/",
+    "seeds": []
+  },
+  "武汉大学": {
+    "root": "https://yz.whu.edu.cn/",
+    "seeds": []
+  },
+  "浙江大学": {
+    "root": "https://www.ccea.zju.edu.cn/",
+    "seeds": []
+  },
+  "北京工业大学": {
+    "root": "https://yanzhao.bjut.edu.cn/",
+    "seeds": []
+  },
+  "北京科技大学": {
+    "root": "https://sfc.ustb.edu.cn/",
+    "seeds": []
+  },
+  "广西大学": {
+    "root": "https://yjsc.gxu.edu.cn/",
+    "seeds": []
+  },
+  "华北电力大学": {
+    "root": "https://yjsy.ncepu.edu.cn/",
+    "seeds": []
+  },
+  "江南大学": {
+    "root": "https://yz.jiangnan.edu.cn/",
+    "seeds": []
+  },
+  "南京航空航天大学": {
+    "root": "https://www.graduate.nuaa.edu.cn/",
+    "seeds": []
+  },
+  "南京理工大学": {
+    "root": "https://gs.njust.edu.cn/",
+    "seeds": []
+  },
+  "四川农业大学": {
+    "root": "https://yan.sicau.edu.cn/",
+    "seeds": []
+  },
+  "太原理工大学": {
+    "root": "https://www.gs.tyut.edu.cn/",
+    "seeds": []
+  },
+  "西南大学": {
+    "root": "https://gcjsxy.swu.edu.cn/",
+    "seeds": []
+  },
+  "长安大学": {
+    "root": "https://highway.chd.edu.cn/",
+    "seeds": []
+  },
+  "中国矿业大学": {
+    "root": "https://cace.cumt.edu.cn/",
+    "seeds": []
+  },
+  "中国矿业大学（北京）": {
+    "root": "https://ljxy.cumtb.edu.cn/",
+    "seeds": []
+  },
+  "北京交通大学": {
+    "root": "https://yzb.bjtu.edu.cn/",
+    "seeds": []
+  },
+  "大连海事大学": {
+    "root": "https://grs.dlmu.edu.cn/",
+    "seeds": []
+  },
+  "东北林业大学": {
+    "root": "https://yz.nefu.edu.cn/",
+    "seeds": []
+  },
+  "贵州大学": {
+    "root": "https://gs.gzu.edu.cn/",
+    "seeds": []
+  },
+  "海南大学": {
+    "root": "https://gs.hainanu.edu.cn/",
+    "seeds": [
+      "https://gs.hainanu.edu.cn/__local/0/6D/6F/CB936332381D12B6ACB9BBAB8EF_4E26C726_110B69.pdf"
+    ]
+  },
+  "合肥工业大学": {
+    "root": "https://civil.hfut.edu.cn/",
+    "seeds": []
+  },
+  "河海大学": {
+    "root": "https://ccte.hhu.edu.cn/",
+    "seeds": []
+  },
+  "暨南大学": {
+    "root": "https://yz.jnu.edu.cn/",
+    "seeds": []
+  },
+  "南昌大学": {
+    "root": "https://yjsy.ncu.edu.cn/",
+    "seeds": [
+      "https://yjsy.ncu.edu.cn/__local/1/40/DD/D4363BDFFF0E263221936E949A8_19E1FF08_ECD9D.pdf"
+    ]
+  },
+  "内蒙古大学": {
+    "root": "https://gs.imu.edu.cn/",
+    "seeds": []
+  },
+  "青海大学": {
+    "root": "https://yjs.qhu.edu.cn/",
+    "seeds": []
+  },
+  "西藏大学": {
+    "root": "https://zjc.utibet.edu.cn/",
+    "seeds": []
+  },
+  "新疆大学": {
+    "root": "https://jzgcxy.xju.edu.cn/",
+    "seeds": []
+  },
+  "云南大学": {
+    "root": "https://www.grs.ynu.edu.cn/",
+    "seeds": []
+  },
+  "中国地质大学（北京）": {
+    "root": "https://set.cugb.edu.cn/",
+    "seeds": []
+  },
+  "中国地质大学（武汉）": {
+    "root": "https://gcxy.cug.edu.cn/",
+    "seeds": []
+  },
+  "中国石油大学（华东）": {
+    "root": "https://yz.upc.edu.cn/",
+    "seeds": []
+  },
+  "哈尔滨工程大学": {
+    "root": "https://yzb.hrbeu.edu.cn/",
+    "seeds": []
+  },
+  "上海大学": {
+    "root": "https://yjszs.shu.edu.cn/",
+    "seeds": []
+  },
+  "北京林业大学": {
+    "root": "https://graduate.bjfu.edu.cn/",
+    "seeds": []
+  },
+  "东北农业大学": {
+    "root": "https://graduate.neau.edu.cn/",
+    "seeds": []
+  },
+  "东华大学": {
+    "root": "https://yjszs.dhu.edu.cn/",
+    "seeds": []
+  },
+  "宁夏大学": {
+    "root": "https://graduate.nxu.edu.cn/",
+    "seeds": []
+  },
+  "石河子大学": {
+    "root": "https://yz.shzu.edu.cn/",
+    "seeds": []
+  },
+  "武汉理工大学": {
+    "root": "https://gd.whut.edu.cn/",
+    "seeds": []
+  },
+  "郑州大学": {
+    "root": "https://gs.zzu.edu.cn/",
+    "seeds": []
+  },
+  "延边大学": {
+    "root": "https://grad.ybu.edu.cn/",
+    "seeds": []
+  },
+  "清华大学": {
+    "root": "https://yz.tsinghua.edu.cn/",
+    "seeds": []
+  },
+  "南京师范大学": {
+    "root": "https://yz.njnu.edu.cn/",
+    "seeds": []
+  }
+}

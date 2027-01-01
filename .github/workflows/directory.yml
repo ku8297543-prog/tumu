@@ -1,13 +1,14 @@
-name: 研招网土木目录更新
+name: 土木研选 · 招生目录与录取公示
 on:
   schedule:
     - cron: '17 19 * * *'
+    - cron: '37 21 * * *'
   workflow_dispatch:
     inputs:
       mode:
         description: 核查范围
         type: choice
-        options: [daily, full, pilot, publish]
+        options: [daily, full, pilot, publish, admissions, admission-test]
         default: daily
   push:
     branches: [main]
@@ -31,17 +32,30 @@ jobs:
         with:
           node-version: 22
       - name: 核对目录、验证数据并刷新离线版本
-        if: github.event_name != 'push' && inputs.mode != 'publish'
+        if: github.event_name != 'push' && inputs.mode != 'publish' && inputs.mode != 'admissions' && inputs.mode != 'admission-test' && github.event.schedule != '37 21 * * *'
         env:
           MODE: ${{ inputs.mode || 'daily' }}
         run: node .github/directory/update.mjs "$MODE"
+      - name: 准备公示采集环境
+        if: inputs.mode == 'admissions' || inputs.mode == 'admission-test' || github.event.schedule == '37 21 * * *'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 扫描院校公示并汇总匿名成绩
+        if: inputs.mode == 'admissions' || inputs.mode == 'admission-test' || github.event.schedule == '37 21 * * *'
+        env:
+          ADMISSION_MODE: ${{ inputs.mode == 'admissions' && 'full' || inputs.mode == 'admission-test' && 'pilot' || 'daily' }}
+        run: |
+          python -m pip install --disable-pip-version-check beautifulsoup4==4.14.3 pypdf==7.4.2
+          python -u .github/admissions/scan.py "$ADMISSION_MODE"
+          node .github/admissions/render.mjs
       - name: 保存已验证的变更
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- index.html sw.js .github/directory/state.json
+          git add -- index.html sw.js .github/directory/state.json .github/admissions/summary.json
           if ! git diff --cached --quiet; then
-            git commit -m "按研招网公开目录核对土木考研数据"
+            git commit -m "更新土木研选目录与院校录取统计"
             git push origin HEAD:main
           fi
           test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
